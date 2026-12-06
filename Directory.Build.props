@@ -6,5 +6,7 @@
     <Version>0.1.0</Version>
     <Authors>DrakenRolle</Authors>
     <Product>R.U.S.E. Replay Viewer</Product>
+    <Copyright>Copyright (C) 2026 DrakenRolle. GPL-3.0-only.</Copyright>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
   </PropertyGroup>
 </Project>

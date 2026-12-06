@@ -67,3 +67,15 @@ language; without it the `RUSE_REPLAY_LANG` environment variable or the Windows 
 | `src/RuseReplay.Cli` | Command line tool |
 
 The pickle reader never runs code from a file: Python classes are only named, never imported or called.
+
+## License
+
+Copyright (C) 2026 DrakenRolle.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+General Public License as published by the Free Software Foundation, version 3 ([LICENSE](LICENSE)).
+It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the
+implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+R.U.S.E. is a game by Eugen Systems, published by Ubisoft. This is a fan-made tool, not affiliated
+with or endorsed by them. No game files are included.
