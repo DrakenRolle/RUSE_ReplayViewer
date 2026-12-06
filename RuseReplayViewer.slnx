@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RuseReplay.Core/RuseReplay.Core.csproj" />
+    <Project Path="src/RuseReplay.Viewer/RuseReplay.Viewer.csproj" />
+    <Project Path="src/RuseReplay.Cli/RuseReplay.Cli.csproj" />
+  </Folder>
+</Solution>
